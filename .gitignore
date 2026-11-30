@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+auth_info_baileys*/
+data/
+tmp/
+media/
+bin/
+container/
+*.log
+state.json
+bot_data.json
+broadcast_groups.json
+uji*.js
+*.bak*
