@@ -13,10 +13,9 @@ console.log(
         : "KOSONG"
 );
 
-const OWNER_NUMBERS = [
-    "6285178955433",
-    ...(process.env.OWNER_NUMBER || "").split(",")
-]
+// Nomor owner diambil dari .env (OWNER_NUMBER), dipisah koma kalau lebih dari satu.
+const OWNER_NUMBERS = (process.env.OWNER_NUMBER || "")
+    .split(",")
     .map(n => n.replace(/\D/g, ""))
     .filter(Boolean);
 

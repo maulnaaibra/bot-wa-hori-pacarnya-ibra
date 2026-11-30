@@ -128,7 +128,7 @@ Perintah berguna:
 Akses dari internet (untuk bot cloud):
 
     https://homeserver.tailabb513.ts.net
-    Token: xin4t0pjz31g6mobywusrhfk8vqcl97d5ea2
+    Token: (disembunyikan)
 
 Matikan akses internet sepenuhnya:
 
