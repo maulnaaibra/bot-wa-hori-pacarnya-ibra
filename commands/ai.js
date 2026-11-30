@@ -101,7 +101,7 @@ async function answer(sock, msg, jid, user, prompt, opts = {}) {
             history,
             prompt: question,
             mediaBuffer,
-            sock, jid, msg,
+            sock, jid, msg, owner,
             askChat: (messages, toolDefs, adaMedia, model) => require("../lib/openai").chat({ messages, tools: toolDefs, model }),
             onKirim: async (k) => {
                 if (k.jenis === "dokumen") {
